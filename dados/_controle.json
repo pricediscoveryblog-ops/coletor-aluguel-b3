@@ -249,6 +249,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 72979,
    "linhas_salvas": 7413
+  },
+  "2026-12-14": {
+   "fonte": "csv-v3",
+   "linhas_b3": 70313,
+   "linhas_salvas": 6895
   }
  },
  "emprestimos_registrados": {
@@ -623,6 +628,16 @@
    "linhas_salvas": 4754
   },
   "2026-12-10": {
+   "fonte": "csv-v3",
+   "linhas_b3": 4750,
+   "linhas_salvas": 4750
+  },
+  "2026-12-11": {
+   "fonte": "csv-v3",
+   "linhas_b3": 4750,
+   "linhas_salvas": 4750
+  },
+  "2026-12-14": {
    "fonte": "csv-v3",
    "linhas_b3": 4750,
    "linhas_salvas": 4750
@@ -1008,6 +1023,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 2690,
    "linhas_salvas": 1417
+  },
+  "2026-12-14": {
+   "fonte": "csv-v3",
+   "linhas_b3": 3076,
+   "linhas_salvas": 1486
   }
  },
  "negocios": {
@@ -1390,6 +1410,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 61499,
    "linhas_salvas": 61499
+  },
+  "2026-12-14": {
+   "fonte": "csv-v3",
+   "linhas_b3": 60390,
+   "linhas_salvas": 60390
   }
  },
  "posicoes_em_aberto": {
@@ -1767,6 +1792,16 @@
    "fonte": "csv-v3",
    "linhas_b3": 2961,
    "linhas_salvas": 2961
+  },
+  "2026-12-11": {
+   "fonte": "csv-v3",
+   "linhas_b3": 2941,
+   "linhas_salvas": 2941
+  },
+  "2026-12-14": {
+   "fonte": "csv-v3",
+   "linhas_b3": 2927,
+   "linhas_salvas": 2927
   }
  },
  "renovacoes": {
@@ -2134,6 +2169,16 @@
    "fonte": "csv-v3",
    "linhas_b3": 43817,
    "linhas_salvas": 43817
+  },
+  "2026-12-11": {
+   "fonte": "csv-v3",
+   "linhas_b3": 40760,
+   "linhas_salvas": 40760
+  },
+  "2026-12-14": {
+   "fonte": "csv-v3",
+   "linhas_b3": 4141,
+   "linhas_salvas": 4141
   }
  }
 }
