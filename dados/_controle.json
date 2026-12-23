@@ -279,6 +279,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 60076,
    "linhas_salvas": 6892
+  },
+  "2026-12-22": {
+   "fonte": "csv-v3",
+   "linhas_b3": 60643,
+   "linhas_salvas": 6896
   }
  },
  "emprestimos_registrados": {
@@ -688,6 +693,11 @@
    "linhas_salvas": 4752
   },
   "2026-12-21": {
+   "fonte": "csv-v3",
+   "linhas_b3": 4755,
+   "linhas_salvas": 4755
+  },
+  "2026-12-22": {
    "fonte": "csv-v3",
    "linhas_b3": 4755,
    "linhas_salvas": 4755
@@ -1103,6 +1113,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 1908,
    "linhas_salvas": 1447
+  },
+  "2026-12-22": {
+   "fonte": "csv-v3",
+   "linhas_b3": 1860,
+   "linhas_salvas": 1393
   }
  },
  "negocios": {
@@ -1917,6 +1932,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 2918,
    "linhas_salvas": 2918
+  },
+  "2026-12-22": {
+   "fonte": "csv-v3",
+   "linhas_b3": 2965,
+   "linhas_salvas": 2965
   }
  },
  "renovacoes": {
