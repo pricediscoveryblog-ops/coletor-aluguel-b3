@@ -289,6 +289,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 63367,
    "linhas_salvas": 7375
+  },
+  "2026-12-24": {
+   "fonte": "csv-v3",
+   "linhas_b3": 60247,
+   "linhas_salvas": 6873
   }
  },
  "emprestimos_registrados": {
