@@ -711,6 +711,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 4755,
    "linhas_salvas": 4755
+  },
+  "2026-12-23": {
+   "fonte": "csv-v3",
+   "linhas_b3": 4743,
+   "linhas_salvas": 4743
   }
  },
  "negociacao_a_vista": {
@@ -1972,6 +1977,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 2965,
    "linhas_salvas": 2965
+  },
+  "2026-12-23": {
+   "fonte": "csv-v3",
+   "linhas_b3": 2959,
+   "linhas_salvas": 2959
   }
  },
  "renovacoes": {
@@ -2374,6 +2384,11 @@
    "fonte": "csv-v3",
    "linhas_b3": 45475,
    "linhas_salvas": 45475
+  },
+  "2026-12-23": {
+   "fonte": "csv-v3",
+   "linhas_b3": 27598,
+   "linhas_salvas": 27598
   }
  }
 }
